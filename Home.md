@@ -1,3 +1,3 @@
-*Python 
-**Ingreso de datos por teclado en Python
+#Python 
+##Ingreso de datos por teclado en Python
 
