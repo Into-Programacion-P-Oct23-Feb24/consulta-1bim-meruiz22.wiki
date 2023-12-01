@@ -1,4 +1,4 @@
-# Python
+# Python 
 ## Condicionales y Ciclos en Python
 ### Condicionales
 Los condicionales son fundamentales en la programación, incluyendo Python, ya que permiten tomar decisiones basadas en ciertas circunstancias. Su función principal es establecer condiciones dentro de un programa para determinar acciones específicas según dichas condiciones. Por ejemplo, pueden determinar el acceso de un usuario mediante la verificación del nombre de usuario y contraseña.
